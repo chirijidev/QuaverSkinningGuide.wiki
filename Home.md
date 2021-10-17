@@ -9,7 +9,7 @@ Also, this guide may be incomplete until I say it is. If you want to help me out
 ---
 ## Table of Contents
 - [Getting Started](https://github.com/chirijidev/QuaverSkinningGuide/wiki/Getting-Started)
-  - [What is skinning?](https://github.com/chirijidev/QuaverSkinningGuide/blob/main/Getting%20Started.md#what-is-skinning)
+  - [What is skinning?](https://github.com/chirijidev/QuaverSkinningGuide/wiki/Getting-Started#what-is-skinning)
 
 - [Creating the Gameplay Elements](https://github.com/chirijidev/QuaverSkinningGuide/blob/main/Creating%20the%20Gameplay%20Elements.md#creating-the-gameplay-elements)
   - [Notes](https://github.com/chirijidev/QuaverSkinningGuide/blob/main/Creating%20the%20Gameplay%20Elements.md#notes)
